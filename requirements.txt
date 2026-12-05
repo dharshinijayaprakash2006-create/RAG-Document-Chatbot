@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+requests
+httpx
+langchain-text-splitters
+langgraph
+chromadb
+sentence-transformers
+streamlit
+pypdf
+python-dotenv
+anthropic
+pytest
